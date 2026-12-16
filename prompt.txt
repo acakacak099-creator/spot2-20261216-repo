@@ -1,0 +1,1 @@
+Build the best spot the difference game: two near-identical pictures side by side, markers on the differences found, several still unfound, and a counter of how many remain. Original art and names, static files under game/, screenshots of the game itself, main.ts hands in game/ + screenshots/ + dossier.json.
